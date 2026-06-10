@@ -1,0 +1,82 @@
+[Wed Jun 10 13:29:52 2026] PHP 8.3.6 Development Server (http://localhost:8000) started
+[Wed Jun 10 13:30:19 2026] [::1]:44972 Accepted
+[Wed Jun 10 13:30:19 2026] [::1]:44972 [200]: GET /index.php
+[Wed Jun 10 13:30:19 2026] [::1]:44972 Closing
+[Wed Jun 10 13:30:19 2026] [::1]:44976 Accepted
+[Wed Jun 10 13:30:19 2026] [::1]:44976 [200]: GET /css/style.css
+[Wed Jun 10 13:30:19 2026] [::1]:44976 Closing
+[Wed Jun 10 13:30:20 2026] [::1]:44978 Accepted
+[Wed Jun 10 13:30:20 2026] [::1]:44978 [404]: GET /images/bg-auth.png - No such file or directory
+[Wed Jun 10 13:30:20 2026] [::1]:44978 Closing
+[Wed Jun 10 13:30:21 2026] [::1]:44986 Accepted
+[Wed Jun 10 13:30:21 2026] [::1]:44986 [302]: POST /auth.php
+[Wed Jun 10 13:30:21 2026] [::1]:44986 Closing
+[Wed Jun 10 13:30:21 2026] [::1]:44996 Accepted
+[Wed Jun 10 13:30:21 2026] [::1]:44996 [200]: GET /buyer_dashboard.php
+[Wed Jun 10 13:30:21 2026] [::1]:44996 Closing
+[Wed Jun 10 13:30:21 2026] [::1]:45006 Accepted
+[Wed Jun 10 13:30:21 2026] [::1]:45020 Accepted
+[Wed Jun 10 13:30:21 2026] [::1]:45028 Accepted
+[Wed Jun 10 13:30:21 2026] [::1]:45006 [200]: GET /css/style.css
+[Wed Jun 10 13:30:21 2026] [::1]:45006 Closing
+[Wed Jun 10 13:30:21 2026] [::1]:45020 [404]: GET /images/laptop.png - No such file or directory
+[Wed Jun 10 13:30:21 2026] [::1]:45020 Closing
+[Wed Jun 10 13:30:21 2026] [::1]:45028 [404]: GET /images/baju.png - No such file or directory
+[Wed Jun 10 13:30:21 2026] [::1]:45028 Closing
+[Wed Jun 10 13:30:21 2026] [::1]:45030 Accepted
+[Wed Jun 10 13:30:21 2026] [::1]:45030 [200]: GET /product_detail.php?id=1
+[Wed Jun 10 13:30:21 2026] [::1]:45030 Closing
+[Wed Jun 10 13:30:21 2026] [::1]:45044 Accepted
+[Wed Jun 10 13:30:21 2026] [::1]:45060 Accepted
+[Wed Jun 10 13:30:21 2026] [::1]:45044 [200]: GET /css/style.css
+[Wed Jun 10 13:30:21 2026] [::1]:45044 Closing
+[Wed Jun 10 13:30:21 2026] [::1]:45060 [404]: GET /images/laptop.png - No such file or directory
+[Wed Jun 10 13:30:21 2026] [::1]:45060 Closing
+[Wed Jun 10 13:30:21 2026] [::1]:45062 Accepted
+[Wed Jun 10 13:30:21 2026] [::1]:45062 [302]: GET /logout.php
+[Wed Jun 10 13:30:21 2026] [::1]:45062 Closing
+[Wed Jun 10 13:30:21 2026] [::1]:45076 Accepted
+[Wed Jun 10 13:30:21 2026] [::1]:45076 [200]: GET /index.php
+[Wed Jun 10 13:30:21 2026] [::1]:45076 Closing
+[Wed Jun 10 13:30:21 2026] [::1]:45084 Accepted
+[Wed Jun 10 13:30:21 2026] [::1]:45084 [200]: GET /css/style.css
+[Wed Jun 10 13:30:21 2026] [::1]:45084 Closing
+[Wed Jun 10 13:30:21 2026] [::1]:45090 Accepted
+[Wed Jun 10 13:30:21 2026] [::1]:45090 [404]: GET /images/bg-auth.png - No such file or directory
+[Wed Jun 10 13:30:21 2026] [::1]:45090 Closing
+[Wed Jun 10 13:30:22 2026] [::1]:45094 Accepted
+[Wed Jun 10 13:30:22 2026] [::1]:45094 [302]: POST /auth.php
+[Wed Jun 10 13:30:22 2026] [::1]:45094 Closing
+[Wed Jun 10 13:30:22 2026] [::1]:45110 Accepted
+[Wed Jun 10 13:30:22 2026] [::1]:45110 [200]: GET /seller_dashboard.php
+[Wed Jun 10 13:30:22 2026] [::1]:45110 Closing
+[Wed Jun 10 13:30:22 2026] [::1]:45122 Accepted
+[Wed Jun 10 13:30:22 2026] [::1]:45122 [200]: GET /css/style.css
+[Wed Jun 10 13:30:22 2026] [::1]:45122 Closing
+[Wed Jun 10 13:30:22 2026] [::1]:45134 Accepted
+[Wed Jun 10 13:30:22 2026] [::1]:45134 [200]: GET /seller_orders.php
+[Wed Jun 10 13:30:22 2026] [::1]:45134 Closing
+[Wed Jun 10 13:30:22 2026] [::1]:45142 Accepted
+[Wed Jun 10 13:30:22 2026] [::1]:45142 [200]: GET /css/style.css
+[Wed Jun 10 13:30:22 2026] [::1]:45142 Closing
+[Wed Jun 10 13:30:23 2026] [::1]:45158 Accepted
+[Wed Jun 10 13:30:23 2026] [::1]:45158 [302]: GET /logout.php
+[Wed Jun 10 13:30:23 2026] [::1]:45158 Closing
+[Wed Jun 10 13:30:23 2026] [::1]:45174 Accepted
+[Wed Jun 10 13:30:23 2026] [::1]:45174 [200]: GET /index.php
+[Wed Jun 10 13:30:23 2026] [::1]:45174 Closing
+[Wed Jun 10 13:30:23 2026] [::1]:45190 Accepted
+[Wed Jun 10 13:30:23 2026] [::1]:45190 [200]: GET /css/style.css
+[Wed Jun 10 13:30:23 2026] [::1]:45190 Closing
+[Wed Jun 10 13:30:23 2026] [::1]:45206 Accepted
+[Wed Jun 10 13:30:23 2026] [::1]:45206 [404]: GET /images/bg-auth.png - No such file or directory
+[Wed Jun 10 13:30:23 2026] [::1]:45206 Closing
+[Wed Jun 10 13:30:23 2026] [::1]:45218 Accepted
+[Wed Jun 10 13:30:23 2026] [::1]:45218 [302]: POST /auth.php
+[Wed Jun 10 13:30:23 2026] [::1]:45218 Closing
+[Wed Jun 10 13:30:23 2026] [::1]:45224 Accepted
+[Wed Jun 10 13:30:23 2026] [::1]:45224 [200]: GET /admin_dashboard.php
+[Wed Jun 10 13:30:23 2026] [::1]:45224 Closing
+[Wed Jun 10 13:30:23 2026] [::1]:45240 Accepted
+[Wed Jun 10 13:30:23 2026] [::1]:45240 [200]: GET /css/style.css
+[Wed Jun 10 13:30:23 2026] [::1]:45240 Closing
